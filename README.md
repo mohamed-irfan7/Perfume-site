@@ -84,7 +84,7 @@ To deploy manually:
 
 **Developed by:** Mohamed Irfan S
 **Website:** [makesolperfume.netlify.app](https://makesolperfume.netlify.app)
-**GitHub:** [@yourusername](https://github.com/yourusername)
+**GitHub:** [mohamed irfan](https://github.com/yourusername)
 
 ---
 
